@@ -1,0 +1,8 @@
+title: Dezhao Feng
+description: Notes on building and evaluating LLM systems and data pipelines.
+url: https://dezhaofeng.github.io
+theme: minima
+github_username: DezhaoFeng
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
